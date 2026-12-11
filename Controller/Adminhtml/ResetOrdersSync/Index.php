@@ -17,6 +17,8 @@ use Yotpo\Core\Model\Sync\Orders\ResetSync;
  */
 class Index extends Action
 {
+    public const ADMIN_RESOURCE = 'Yotpo_Core::config_sync_reviews';
+
     /**
      * Json Factory
      *
