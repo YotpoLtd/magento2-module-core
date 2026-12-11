@@ -14,6 +14,8 @@ use Magento\Framework\Controller\ResultInterface;
  */
 class DownloadLogs extends Action
 {
+    public const ADMIN_RESOURCE = 'Yotpo_Core::config_sync_reviews';
+
     const ORDERS_LOG    = 'orders';
     const CATALOG_LOG   = 'catalog';
     const CUSTOMERS_LOG = 'customers';
